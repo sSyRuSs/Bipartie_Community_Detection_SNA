@@ -1,0 +1,37 @@
+{
+  "method": "proj_louvain",
+  "dataset": "imdb",
+  "seed": 46,
+  "k_u": 4,
+  "k_v": 4,
+  "active_clusters_u": 4,
+  "active_clusters_v": 4,
+  "max_cluster_share": 0.39546191247974066,
+  "metrics": {
+    "q_bip": 0.19451291929301917,
+    "intra_edge_ratio": 0.4700337368525501,
+    "conductance": 0.5837367802246842,
+    "topic_npmi": 0.14350112032952195,
+    "nmi": 0.1561664933482573,
+    "ari": 0.06292925064623762,
+    "macro_f1": 0.059190925890559576
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 0.953653900000063,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/imdb/proj_louvain_seed46_assignments.npz",
+  "config": {
+    "projection_weighting": "cooccurrence",
+    "resolution": 1.0,
+    "k_requested": null,
+    "alignment_mode": "argmax_merge",
+    "raw_k_u": 4,
+    "raw_k_v": 5,
+    "non_empty_u": 4,
+    "non_empty_v": 4,
+    "cluster_entropy_u": 1.3216459539520602,
+    "cluster_entropy_v": 1.360346138523112,
+    "coherence_encoder": null
+  }
+}

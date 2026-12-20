@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "attr-bimodgnn"
+version = "0.1.0"
+description = "Direct Attributed Bipartite Graph Community Detection via Differentiable Bipartite Modularity Optimization (Attr-BiModGNN)"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.6.0",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "scikit-learn>=1.5",
+    "pandas>=2.2",
+    "networkx>=3.3",
+    "python-igraph>=1.0.0",
+    "igraph>=1.0.0",
+    "leidenalg>=0.10.2",
+    "sentence-transformers>=5.0.0",
+    "transformers>=5.0.0",
+    "torch-geometric>=2.6.0",
+    "matplotlib>=3.9",
+    "seaborn>=0.13",
+    "nbformat>=5.10",
+    "pytest>=8.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu126" }
+
+[[tool.uv.index]]
+name = "pytorch-cu126"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true

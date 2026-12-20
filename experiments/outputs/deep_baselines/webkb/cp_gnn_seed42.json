@@ -1,0 +1,34 @@
+{
+  "method": "cp_gnn",
+  "dataset": "webkb",
+  "seed": 42,
+  "k_u": 4,
+  "k_v": 4,
+  "active_clusters_u": 4,
+  "active_clusters_v": 4,
+  "max_cluster_share": 0.55,
+  "metrics": {
+    "q_bip": 7.966273772042065e-05,
+    "intra_edge_ratio": 0.2568142976300885,
+    "conductance": 0.8572781267251028,
+    "topic_npmi": 0.10400117833623582,
+    "nmi": 0.0005726376427046702,
+    "ari": -0.0001495392391822518,
+    "macro_f1": 0.24890772526268098
+  },
+  "sec_per_epoch": 0.044094066249999744,
+  "total_train_sec": 3.5275252999999793,
+  "peak_vram_mb": 176.34375,
+  "device": "cuda",
+  "assignments_path": "experiments/outputs/deep_baselines/webkb/cp_gnn_seed42_assignments.npz",
+  "config": {
+    "k": 4,
+    "epochs": 80,
+    "lr": 0.01,
+    "hidden_dim": 128,
+    "max_k_path": 2,
+    "batch_pairs": 4096,
+    "neg_samples": 3,
+    "align_mode": "hungarian"
+  }
+}

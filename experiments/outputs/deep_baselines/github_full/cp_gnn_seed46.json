@@ -1,0 +1,36 @@
+{
+  "method": "cp_gnn",
+  "dataset": "github_full",
+  "seed": 46,
+  "k_u": 16,
+  "k_v": 16,
+  "active_clusters_u": 16,
+  "active_clusters_v": 16,
+  "max_cluster_share": 0.17692182144605842,
+  "metrics": {
+    "q_bip": 0.008345317451985024,
+    "intra_edge_ratio": 0.07249194414607948,
+    "conductance": 0.9566660511960474,
+    "semantic_coherence": 0.5731506186252757,
+    "coh_u": 0.600017747289898,
+    "coh_v": 0.543614772669988,
+    "coh_uv": 0.5462834899606533,
+    "tfidf_coh_u": 0.006490380373228909,
+    "topic_npmi": -0.3670215780807828
+  },
+  "sec_per_epoch": 0.0670602012499785,
+  "total_train_sec": 5.364816099998279,
+  "peak_vram_mb": 700.59033203125,
+  "device": "cuda",
+  "assignments_path": "experiments/outputs/deep_baselines/github_full/cp_gnn_seed46_assignments.npz",
+  "config": {
+    "k": 16,
+    "epochs": 80,
+    "lr": 0.01,
+    "hidden_dim": 128,
+    "max_k_path": 2,
+    "batch_pairs": 4096,
+    "neg_samples": 3,
+    "align_mode": "hungarian"
+  }
+}

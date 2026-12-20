@@ -1,0 +1,35 @@
+{
+  "method": "coin",
+  "dataset": "github_core",
+  "seed": 46,
+  "k_u": 7,
+  "k_v": 4,
+  "active_clusters_u": 7,
+  "active_clusters_v": 4,
+  "max_cluster_share": 0.9386998254799301,
+  "metrics": {
+    "q_bip": 0.08525471589264488,
+    "intra_edge_ratio": 0.4002594990109259,
+    "conductance": 0.8398515734818816,
+    "semantic_coherence": 0.5823039573995877,
+    "coh_u": 0.6075095227728556,
+    "coh_v": 0.5564962536883589,
+    "coh_uv": 0.5570983920263198,
+    "tfidf_coh_u": 0.008265467062875537,
+    "topic_npmi": -0.3497002146121244
+  },
+  "sec_per_epoch": 0.02991849400001229,
+  "total_train_sec": 2.991849400001229,
+  "peak_vram_mb": 257.31982421875,
+  "device": "cuda",
+  "assignments_path": "experiments/outputs/deep_baselines/github_core/coin_seed46_assignments.npz",
+  "config": {
+    "k": 16,
+    "epochs": 100,
+    "lr": 0.005,
+    "hidden_dim": 128,
+    "lambda_mi": 1.0,
+    "batch_edges": 4096,
+    "align_mode": "argmax_merge"
+  }
+}

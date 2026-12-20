@@ -1,0 +1,47 @@
+{
+  "method": "spectral_coclus",
+  "group": "classical",
+  "dataset": "webkb",
+  "n_seeds": 5,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "metrics_mean": {
+    "q_bip": 0.16120398356175653,
+    "intra_edge_ratio": 0.4169160235882899,
+    "conductance": 0.5787025580631149,
+    "topic_npmi": 0.16023607972806636,
+    "nmi": 0.410274228539439,
+    "ari": 0.381503450980326,
+    "macro_f1": 0.6296014720524552
+  },
+  "metrics_std": {
+    "q_bip": 0.00018916084708102304,
+    "intra_edge_ratio": 0.0001402781613944941,
+    "conductance": 5.260386804004907e-05,
+    "topic_npmi": 0.0008557367632195397,
+    "nmi": 0.0006221495866476078,
+    "ari": 0.0018210705201205468,
+    "macro_f1": 0.0011254345409316177
+  },
+  "k_u_mean": 4.0,
+  "k_u_std": 0.0,
+  "k_v_mean": 4.0,
+  "k_v_std": 0.0,
+  "stability_ari": 0.99249101596731,
+  "stability_nmi": 0.9882510273250313,
+  "stability_ari_v": 0.9916145725816289,
+  "stability_nmi_v": 0.9873625020735636,
+  "total_train_sec_mean": 0.09387202000007164,
+  "total_train_sec_std": 0.02404115717912193,
+  "sec_per_epoch_mean": null,
+  "sec_per_epoch_std": null,
+  "peak_vram_mb_mean": 0.0,
+  "peak_vram_mb_std": 0.0,
+  "peak_vram_mb_max": 0.0,
+  "coherence_encoder": null
+}

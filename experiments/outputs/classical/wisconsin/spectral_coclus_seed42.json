@@ -1,0 +1,35 @@
+{
+  "method": "spectral_coclus",
+  "dataset": "wisconsin",
+  "seed": 42,
+  "k_u": 5,
+  "k_v": 5,
+  "active_clusters_u": 5,
+  "active_clusters_v": 5,
+  "max_cluster_share": 0.47924528301886793,
+  "metrics": {
+    "q_bip": 0.23460280837821543,
+    "intra_edge_ratio": 0.47855096353860044,
+    "conductance": 0.5654168047811376,
+    "topic_npmi": 0.2518479847239209,
+    "nmi": 0.438297737101763,
+    "ari": 0.476609895635425,
+    "macro_f1": 0.5554681184520616
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 0.07879410000032294,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/wisconsin/spectral_coclus_seed42_assignments.npz",
+  "config": {
+    "k_requested": 5,
+    "k_effective": 5,
+    "zero_degree_u": 0,
+    "zero_degree_v": 77,
+    "non_empty_u": 5,
+    "non_empty_v": 5,
+    "cluster_entropy_u": 1.3438798564137244,
+    "cluster_entropy_v": 1.5294461807888196,
+    "coherence_encoder": null
+  }
+}

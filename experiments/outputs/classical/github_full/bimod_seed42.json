@@ -1,0 +1,53 @@
+{
+  "method": "bimod",
+  "dataset": "github_full",
+  "seed": 42,
+  "k_u": 4549,
+  "k_v": 4549,
+  "active_clusters_u": 4549,
+  "active_clusters_v": 4549,
+  "max_cluster_share": 0.21967061006726976,
+  "metrics": {
+    "q_bip": 0.5715437680917808,
+    "intra_edge_ratio": 0.6789473684210526,
+    "conductance": 0.48463486053697497,
+    "semantic_coherence": 0.6307831706920779,
+    "coh_u": 0.6513354893105952,
+    "coh_v": 0.5992817371333024,
+    "coh_uv": 0.6102308520735605,
+    "tfidf_coh_u": 0.03412615871205317,
+    "topic_npmi": 0.5419307698501561
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 2.963122000000112,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/github_full/bimod_seed42_assignments.npz",
+  "config": {
+    "resolution": 1.0,
+    "k_requested": null,
+    "auto_k": 4549,
+    "brim_polished": false,
+    "non_empty_u": 4549,
+    "non_empty_v": 4549,
+    "cluster_entropy_u": 4.024905360003417,
+    "cluster_entropy_v": 5.775576690316311,
+    "coherence_encoder": "BAAI/bge-small-en-v1.5",
+    "fixed_k_comparison": {
+      "k_target": 16,
+      "k_u": 16,
+      "k_v": 16,
+      "metrics": {
+        "q_bip": 0.6288364027396249,
+        "intra_edge_ratio": 0.7805424274973147,
+        "conductance": 0.28456512825554925,
+        "semantic_coherence": 0.6017492256618964,
+        "coh_u": 0.6384019137188074,
+        "coh_v": 0.5544084311416493,
+        "coh_uv": 0.5650965376049855,
+        "tfidf_coh_u": 0.018493247580117403,
+        "topic_npmi": 0.14996372516021245
+      }
+    }
+  }
+}

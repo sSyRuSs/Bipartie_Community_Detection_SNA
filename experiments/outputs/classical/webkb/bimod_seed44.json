@@ -1,0 +1,35 @@
+{
+  "method": "bimod",
+  "dataset": "webkb",
+  "seed": 44,
+  "k_u": 6,
+  "k_v": 6,
+  "active_clusters_u": 6,
+  "active_clusters_v": 6,
+  "max_cluster_share": 0.43724696356275305,
+  "metrics": {
+    "q_bip": 0.19518402064922957,
+    "intra_edge_ratio": 0.47165788813644344,
+    "conductance": 0.6460919898391383,
+    "topic_npmi": 0.16234324245394058,
+    "nmi": 0.3935044812207337,
+    "ari": 0.3490968650989825,
+    "macro_f1": 0.5365623513152249
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 2.7110970000003363,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/webkb/bimod_seed44_assignments.npz",
+  "config": {
+    "resolution": 1.0,
+    "k_requested": null,
+    "auto_k": 6,
+    "brim_polished": true,
+    "non_empty_u": 6,
+    "non_empty_v": 6,
+    "cluster_entropy_u": 1.3114730266450463,
+    "cluster_entropy_v": 1.3383290155461083,
+    "coherence_encoder": null
+  }
+}

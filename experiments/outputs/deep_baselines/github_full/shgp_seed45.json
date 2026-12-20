@@ -1,0 +1,36 @@
+{
+  "method": "shgp",
+  "dataset": "github_full",
+  "seed": 45,
+  "k_u": 16,
+  "k_v": 16,
+  "active_clusters_u": 16,
+  "active_clusters_v": 16,
+  "max_cluster_share": 0.12341548337957674,
+  "metrics": {
+    "q_bip": 0.4550244284756698,
+    "intra_edge_ratio": 0.5404081632653062,
+    "conductance": 0.5152548431729573,
+    "semantic_coherence": 0.6062171878969789,
+    "coh_u": 0.6444700444420316,
+    "coh_v": 0.5577636437733597,
+    "coh_uv": 0.5679643313519263,
+    "tfidf_coh_u": 0.020463415362269456,
+    "topic_npmi": 0.09509059692752043
+  },
+  "sec_per_epoch": 0.04982638374999624,
+  "total_train_sec": 3.986110699999699,
+  "peak_vram_mb": 429.7900390625,
+  "device": "cuda",
+  "assignments_path": "experiments/outputs/deep_baselines/github_full/shgp_seed45_assignments.npz",
+  "config": {
+    "k": 16,
+    "k_pseudo_init": 32,
+    "lpa_init_mode": "leiden_collapse_guard",
+    "epochs": 80,
+    "warmup_epochs": 15,
+    "lr": 0.005,
+    "hidden_dim": 128,
+    "align_mode": "hungarian"
+  }
+}

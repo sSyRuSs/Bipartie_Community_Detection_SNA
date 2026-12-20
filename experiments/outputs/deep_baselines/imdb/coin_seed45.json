@@ -1,0 +1,33 @@
+{
+  "method": "coin",
+  "dataset": "imdb",
+  "seed": 45,
+  "k_u": 2,
+  "k_v": 2,
+  "active_clusters_u": 2,
+  "active_clusters_v": 2,
+  "max_cluster_share": 0.8791267305644302,
+  "metrics": {
+    "q_bip": 0.08995599357754125,
+    "intra_edge_ratio": 0.710656876364358,
+    "conductance": 0.5798369457148539,
+    "topic_npmi": 0.08505824649661138,
+    "nmi": 0.06665363018884896,
+    "ari": 0.011250952670575435,
+    "macro_f1": 0.02893684020339158
+  },
+  "sec_per_epoch": 0.014684229000013148,
+  "total_train_sec": 1.4684229000013147,
+  "peak_vram_mb": 57.08056640625,
+  "device": "cuda",
+  "assignments_path": "experiments/outputs/deep_baselines/imdb/coin_seed45_assignments.npz",
+  "config": {
+    "k": 17,
+    "epochs": 100,
+    "lr": 0.005,
+    "hidden_dim": 128,
+    "lambda_mi": 1.0,
+    "batch_edges": 4096,
+    "align_mode": "argmax_merge"
+  }
+}

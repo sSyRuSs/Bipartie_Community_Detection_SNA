@@ -1,0 +1,35 @@
+{
+  "method": "spectral_coclus",
+  "dataset": "imdb",
+  "seed": 45,
+  "k_u": 17,
+  "k_v": 17,
+  "active_clusters_u": 17,
+  "active_clusters_v": 17,
+  "max_cluster_share": 0.16826411075612355,
+  "metrics": {
+    "q_bip": 0.21405055845216997,
+    "intra_edge_ratio": 0.3235761063703116,
+    "conductance": 0.697067977573627,
+    "topic_npmi": 0.10929056370001065,
+    "nmi": 0.3213162280387315,
+    "ari": 0.1204867409129918,
+    "macro_f1": 0.26183460209669107
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 0.07339589999992313,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/imdb/spectral_coclus_seed45_assignments.npz",
+  "config": {
+    "k_requested": 17,
+    "k_effective": 17,
+    "zero_degree_u": 0,
+    "zero_degree_v": 0,
+    "non_empty_u": 17,
+    "non_empty_v": 17,
+    "cluster_entropy_u": 2.612948141398252,
+    "cluster_entropy_v": 2.5259217432751178,
+    "coherence_encoder": null
+  }
+}

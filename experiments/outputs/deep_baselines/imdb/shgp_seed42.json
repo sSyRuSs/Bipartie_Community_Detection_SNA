@@ -1,0 +1,34 @@
+{
+  "method": "shgp",
+  "dataset": "imdb",
+  "seed": 42,
+  "k_u": 17,
+  "k_v": 17,
+  "active_clusters_u": 17,
+  "active_clusters_v": 17,
+  "max_cluster_share": 0.09105431309904154,
+  "metrics": {
+    "q_bip": 0.12445141135893355,
+    "intra_edge_ratio": 0.18952173050208374,
+    "conductance": 0.8184930782122818,
+    "topic_npmi": 0.0519425196964684,
+    "nmi": 0.24620397031857888,
+    "ari": 0.08446653687926325,
+    "macro_f1": 0.21917665077839546
+  },
+  "sec_per_epoch": 0.012101323749993754,
+  "total_train_sec": 0.9681058999995003,
+  "peak_vram_mb": 34.05517578125,
+  "device": "cuda",
+  "assignments_path": "experiments/outputs/deep_baselines/imdb/shgp_seed42_assignments.npz",
+  "config": {
+    "k": 17,
+    "k_pseudo_init": 7,
+    "lpa_init_mode": "leiden_collapse_guard",
+    "epochs": 80,
+    "warmup_epochs": 15,
+    "lr": 0.005,
+    "hidden_dim": 128,
+    "align_mode": "hungarian"
+  }
+}

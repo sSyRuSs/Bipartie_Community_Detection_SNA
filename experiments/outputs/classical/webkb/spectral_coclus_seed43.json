@@ -1,0 +1,35 @@
+{
+  "method": "spectral_coclus",
+  "dataset": "webkb",
+  "seed": 43,
+  "k_u": 4,
+  "k_v": 4,
+  "active_clusters_u": 4,
+  "active_clusters_v": 4,
+  "max_cluster_share": 0.363,
+  "metrics": {
+    "q_bip": 0.16135669044060919,
+    "intra_edge_ratio": 0.416811031200238,
+    "conductance": 0.578737729306906,
+    "topic_npmi": 0.15940966881669452,
+    "nmi": 0.4104280082230047,
+    "ari": 0.38256882208598725,
+    "macro_f1": 0.63036071522404
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 0.08448490000000675,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/webkb/spectral_coclus_seed43_assignments.npz",
+  "config": {
+    "k_requested": 4,
+    "k_effective": 4,
+    "zero_degree_u": 0,
+    "zero_degree_v": 0,
+    "non_empty_u": 4,
+    "non_empty_v": 4,
+    "cluster_entropy_u": 1.3576343777397923,
+    "cluster_entropy_v": 1.30256748775591,
+    "coherence_encoder": null
+  }
+}

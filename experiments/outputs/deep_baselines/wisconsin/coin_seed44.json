@@ -1,0 +1,33 @@
+{
+  "method": "coin",
+  "dataset": "wisconsin",
+  "seed": 44,
+  "k_u": 5,
+  "k_v": 5,
+  "active_clusters_u": 3,
+  "active_clusters_v": 2,
+  "max_cluster_share": 0.7433962264150943,
+  "metrics": {
+    "q_bip": 0.0190309538776659,
+    "intra_edge_ratio": 0.5096746340123238,
+    "conductance": 0.7989836294342162,
+    "topic_npmi": 0.08435088996287345,
+    "nmi": 0.10721563258314758,
+    "ari": 0.16124304163872444,
+    "macro_f1": 0.26937552868587356
+  },
+  "sec_per_epoch": 0.014167727999993076,
+  "total_train_sec": 1.4167727999993076,
+  "peak_vram_mb": 54.5087890625,
+  "device": "cuda",
+  "assignments_path": "experiments/outputs/deep_baselines/wisconsin/coin_seed44_assignments.npz",
+  "config": {
+    "k": 5,
+    "epochs": 100,
+    "lr": 0.005,
+    "hidden_dim": 128,
+    "lambda_mi": 1.0,
+    "batch_edges": 4096,
+    "align_mode": "argmax_merge"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "method": "bimod",
+  "dataset": "imdb",
+  "seed": 45,
+  "k_u": 64,
+  "k_v": 64,
+  "active_clusters_u": 64,
+  "active_clusters_v": 64,
+  "max_cluster_share": 0.20745542949756887,
+  "metrics": {
+    "q_bip": 0.295663902430264,
+    "intra_edge_ratio": 0.4586723556261163,
+    "conductance": 0.7743120657770253,
+    "topic_npmi": 0.17269975282327626,
+    "nmi": 0.3330868608651818,
+    "ari": 0.12266290834598327,
+    "macro_f1": 0.1835137398994867
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 0.2982213000000229,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/imdb/bimod_seed45_assignments.npz",
+  "config": {
+    "resolution": 1.0,
+    "k_requested": null,
+    "auto_k": 64,
+    "brim_polished": true,
+    "non_empty_u": 64,
+    "non_empty_v": 64,
+    "cluster_entropy_u": 2.4689825534524985,
+    "cluster_entropy_v": 2.4462540258614354,
+    "coherence_encoder": null
+  }
+}

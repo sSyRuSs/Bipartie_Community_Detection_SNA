@@ -1,0 +1,1 @@
+{"seed": 46, "q_bip": 0.565215146101405, "intra_edge_ratio": 0.6874865735767991, "conductance": 0.4920287884298332, "k_u": 13, "peak_vram_mb": 872.6611328125, "total_train_sec": 15.570684700000129, "semantic_coherence": 0.5991588005669832, "coherence_lift": 0.02591690735886898, "mean_gate_u": 0.4846731722354889, "mean_gate_v": 0.49595335125923157}

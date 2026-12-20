@@ -1,0 +1,33 @@
+{
+  "method": "coin",
+  "dataset": "webkb",
+  "seed": 43,
+  "k_u": 2,
+  "k_v": 2,
+  "active_clusters_u": 2,
+  "active_clusters_v": 2,
+  "max_cluster_share": 0.9718980709692784,
+  "metrics": {
+    "q_bip": 0.019640150204500717,
+    "intra_edge_ratio": 0.504179280335509,
+    "conductance": 0.8587043266559586,
+    "topic_npmi": 0.059722065649530164,
+    "nmi": 0.05900330334766156,
+    "ari": 0.013925072183629471,
+    "macro_f1": 0.19921452889743885
+  },
+  "sec_per_epoch": 0.03224620500001038,
+  "total_train_sec": 3.2246205000010377,
+  "peak_vram_mb": 121.99462890625,
+  "device": "cuda",
+  "assignments_path": "experiments/outputs/deep_baselines/webkb/coin_seed43_assignments.npz",
+  "config": {
+    "k": 4,
+    "epochs": 100,
+    "lr": 0.005,
+    "hidden_dim": 128,
+    "lambda_mi": 1.0,
+    "batch_edges": 4096,
+    "align_mode": "hungarian"
+  }
+}

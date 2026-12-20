@@ -1,0 +1,14 @@
+{
+  "seed": 46,
+  "q_bip": 0.0044532824564461615,
+  "intra_edge_ratio": 0.9985740331180182,
+  "conductance": 0.15556836012555514,
+  "semantic_coherence": 0.5739756921788488,
+  "coherence_lift": 4.793501654831722e-05,
+  "seed_topic_nmi": 0.001034275973820924,
+  "seed_topic_ari": 0.0001159491102191235,
+  "seed_topic_f1": 0.021240473669426455,
+  "k_u": 16,
+  "peak_vram_mb": 0.0,
+  "total_train_sec": 6.504575400000249
+}

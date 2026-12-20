@@ -1,0 +1,39 @@
+{
+  "method": "proj_leiden",
+  "dataset": "github_core",
+  "seed": 44,
+  "k_u": 6,
+  "k_v": 6,
+  "active_clusters_u": 6,
+  "active_clusters_v": 6,
+  "max_cluster_share": 0.38285340314136124,
+  "metrics": {
+    "q_bip": 0.38973978464148673,
+    "intra_edge_ratio": 0.5903815202671564,
+    "conductance": 0.5348369884543769,
+    "semantic_coherence": 0.5996712952472436,
+    "coh_u": 0.6357723564723198,
+    "coh_v": 0.5709820993554028,
+    "coh_uv": 0.5635702340221675,
+    "tfidf_coh_u": 0.017819854523249173,
+    "topic_npmi": 0.13684357149551385
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 52.29221890000008,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/github_core/proj_leiden_seed44_assignments.npz",
+  "config": {
+    "projection_weighting": "cooccurrence",
+    "resolution": 1.0,
+    "k_requested": null,
+    "alignment_mode": "argmax_merge",
+    "raw_k_u": 6,
+    "raw_k_v": 7,
+    "non_empty_u": 6,
+    "non_empty_v": 6,
+    "cluster_entropy_u": 1.7184578088263702,
+    "cluster_entropy_v": 1.5206294520450692,
+    "coherence_encoder": "BAAI/bge-small-en-v1.5"
+  }
+}

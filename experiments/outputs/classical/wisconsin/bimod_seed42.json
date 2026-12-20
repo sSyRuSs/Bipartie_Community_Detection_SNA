@@ -1,0 +1,49 @@
+{
+  "method": "bimod",
+  "dataset": "wisconsin",
+  "seed": 42,
+  "k_u": 29,
+  "k_v": 29,
+  "active_clusters_u": 29,
+  "active_clusters_v": 29,
+  "max_cluster_share": 0.4188679245283019,
+  "metrics": {
+    "q_bip": 0.23307746586509667,
+    "intra_edge_ratio": 0.38137289532556223,
+    "conductance": 0.8026489650916407,
+    "topic_npmi": 0.30819811887512133,
+    "nmi": 0.42615308477228786,
+    "ari": 0.4050680833305018,
+    "macro_f1": 0.47200382127047547
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 0.21636110000008557,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/wisconsin/bimod_seed42_assignments.npz",
+  "config": {
+    "resolution": 1.0,
+    "k_requested": null,
+    "auto_k": 106,
+    "brim_polished": true,
+    "non_empty_u": 29,
+    "non_empty_v": 29,
+    "cluster_entropy_u": 2.0762536971782115,
+    "cluster_entropy_v": 2.5094260429779403,
+    "coherence_encoder": null,
+    "fixed_k_comparison": {
+      "k_target": 5,
+      "k_u": 5,
+      "k_v": 5,
+      "metrics": {
+        "q_bip": 0.2596309299942849,
+        "intra_edge_ratio": 0.5212920444287452,
+        "conductance": 0.55853525420913,
+        "topic_npmi": 0.24038568908160599,
+        "nmi": 0.42125836557181107,
+        "ari": 0.46694319343245283,
+        "macro_f1": 0.4826647037173354
+      }
+    }
+  }
+}

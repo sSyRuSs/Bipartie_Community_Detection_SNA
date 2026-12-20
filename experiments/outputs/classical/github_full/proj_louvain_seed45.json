@@ -1,0 +1,39 @@
+{
+  "method": "proj_louvain",
+  "dataset": "github_full",
+  "seed": 45,
+  "k_u": 6,
+  "k_v": 6,
+  "active_clusters_u": 6,
+  "active_clusters_v": 6,
+  "max_cluster_share": 0.30398237310266035,
+  "metrics": {
+    "q_bip": 0.4539591214590873,
+    "intra_edge_ratio": 0.6575563909774436,
+    "conductance": 0.4543187588758369,
+    "semantic_coherence": 0.5976402182470026,
+    "coh_u": 0.6352868539777964,
+    "coh_v": 0.5528875746021485,
+    "coh_uv": 0.5599935825162089,
+    "tfidf_coh_u": 0.017568459683757528,
+    "topic_npmi": 0.11838210041643796
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 27.949656299999788,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/github_full/proj_louvain_seed45_assignments.npz",
+  "config": {
+    "projection_weighting": "cooccurrence",
+    "resolution": 1.0,
+    "k_requested": null,
+    "alignment_mode": "argmax_merge",
+    "raw_k_u": 6,
+    "raw_k_v": 43,
+    "non_empty_u": 6,
+    "non_empty_v": 6,
+    "cluster_entropy_u": 1.696990505896169,
+    "cluster_entropy_v": 1.6922294030211102,
+    "coherence_encoder": "BAAI/bge-small-en-v1.5"
+  }
+}

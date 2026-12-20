@@ -1,0 +1,121 @@
+{
+  "generated_utc": "2026-11-23T00:49:08Z",
+  "env": {
+    "python_version": "3.13.15",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch_version": "2.14.1+cu126",
+    "cuda_available": true,
+    "cuda_version": "12.6",
+    "device_count": 1,
+    "device_name": "NVIDIA GeForce RTX 3050 Laptop GPU",
+    "total_vram_mb": 4095.5
+  },
+  "github_source_sha256": {
+    "manifest.json": "541b84d9aa1b180b44caa000f5e5c655986eff776663f62618e374528dbca55b",
+    "repositories.csv": "4d85df37f58439a5845bc63b0fee1e1af3ddd676bbefa82f900e0fb81365bbab",
+    "topic_frequency.csv": "702ff76755e044ba6500fb3a073076c068af5c5803f86656053c73a94a8d49e6",
+    "repo_topics.csv": "d7afa1a0d6923752f1ebd8309be828ed3bcfa1a77330f0e7781c1d52f863cd20"
+  },
+  "datasets": {
+    "github_core": {
+      "dataset": "github_core",
+      "cache_path": "data/cache/github_core.pt",
+      "byte_size": 85703283,
+      "sha256": "683f68f4a4fd689fbff3b3b1138b56b4edbe1517b7bbbb741c1a4d104f906ef9",
+      "num_u": 21555,
+      "num_v": 4584,
+      "num_edges": 141041,
+      "num_classes": null,
+      "d_u": 409,
+      "d_v": 385,
+      "coherence_dim": 384,
+      "text_encoder": "sentence-transformers/all-MiniLM-L6-v2",
+      "coherence_encoder": "BAAI/bge-small-en-v1.5",
+      "feature_method": null,
+      "source_sha256": {
+        "manifest.json": "541b84d9aa1b180b44caa000f5e5c655986eff776663f62618e374528dbca55b",
+        "repositories.csv": "4d85df37f58439a5845bc63b0fee1e1af3ddd676bbefa82f900e0fb81365bbab",
+        "topic_frequency.csv": "702ff76755e044ba6500fb3a073076c068af5c5803f86656053c73a94a8d49e6",
+        "repo_topics.csv": "d7afa1a0d6923752f1ebd8309be828ed3bcfa1a77330f0e7781c1d52f863cd20"
+      },
+      "build_sec": 115.61
+    },
+    "github_full": {
+      "dataset": "github_full",
+      "cache_path": "data/cache/github_full.pt",
+      "byte_size": 186140467,
+      "sha256": "9dc9e23dc96a1174b9a38ef1e2f71cb3d2c00628e0e6d82c1ed856cb692733e8",
+      "num_u": 21555,
+      "num_v": 36762,
+      "num_edges": 186200,
+      "num_classes": null,
+      "d_u": 409,
+      "d_v": 385,
+      "coherence_dim": 384,
+      "text_encoder": "sentence-transformers/all-MiniLM-L6-v2",
+      "coherence_encoder": "BAAI/bge-small-en-v1.5",
+      "feature_method": null,
+      "source_sha256": {
+        "manifest.json": "541b84d9aa1b180b44caa000f5e5c655986eff776663f62618e374528dbca55b",
+        "repositories.csv": "4d85df37f58439a5845bc63b0fee1e1af3ddd676bbefa82f900e0fb81365bbab",
+        "topic_frequency.csv": "702ff76755e044ba6500fb3a073076c068af5c5803f86656053c73a94a8d49e6",
+        "repo_topics.csv": "d7afa1a0d6923752f1ebd8309be828ed3bcfa1a77330f0e7781c1d52f863cd20"
+      },
+      "build_sec": 115.61
+    },
+    "webkb": {
+      "dataset": "webkb",
+      "cache_path": "data/cache/webkb.pt",
+      "byte_size": 8184713,
+      "sha256": "dd8829bc19bc85abfc94ed7d8b7e5d09607d418a2012d23c59624dcb03d9219d",
+      "num_u": 4199,
+      "num_v": 1000,
+      "num_edges": 342882,
+      "num_classes": 4,
+      "d_u": 128,
+      "d_v": 128,
+      "coherence_dim": null,
+      "text_encoder": null,
+      "coherence_encoder": null,
+      "feature_method": "TruncatedSVD(128, random_state=42) + StandardScaler",
+      "source_sha256": "b1476061c365eb6fca813c2a774639d4a2f6fb2ebde07ce8525fbd8e5c3d648b",
+      "build_sec": 0.012
+    },
+    "wisconsin": {
+      "dataset": "wisconsin",
+      "cache_path": "data/cache/wisconsin.pt",
+      "byte_size": 1420721,
+      "sha256": "cdf0eb0ec3891b83ce14d83a0213886fa513093cb144fd5ce5152f2c2bd79d44",
+      "num_u": 265,
+      "num_v": 1703,
+      "num_edges": 25479,
+      "num_classes": 5,
+      "d_u": 128,
+      "d_v": 128,
+      "coherence_dim": null,
+      "text_encoder": null,
+      "coherence_encoder": null,
+      "feature_method": "TruncatedSVD(128, random_state=42) + StandardScaler",
+      "source_sha256": "181002c7f5ea5013717459b4101e9afa5bcaabbe9a036ba943bade2fe7868c84",
+      "build_sec": 0.004
+    },
+    "imdb": {
+      "dataset": "imdb",
+      "cache_path": "data/cache/imdb.pt",
+      "byte_size": 1608063,
+      "sha256": "ce4b1e094abd8b929385c89d3d76ee108466c5fd775ba4f25e55f07ae56ac283",
+      "num_u": 617,
+      "num_v": 1878,
+      "num_edges": 20156,
+      "num_classes": 17,
+      "d_u": 128,
+      "d_v": 128,
+      "coherence_dim": null,
+      "text_encoder": null,
+      "coherence_encoder": null,
+      "feature_method": "TruncatedSVD(128, random_state=42) + StandardScaler",
+      "source_sha256": "7c601ca67eef73f80f8663c62e9868cab40000d5c315cb5395b0f8e275e8a880",
+      "build_sec": 0.005
+    }
+  }
+}

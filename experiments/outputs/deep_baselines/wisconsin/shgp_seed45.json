@@ -1,0 +1,34 @@
+{
+  "method": "shgp",
+  "dataset": "wisconsin",
+  "seed": 45,
+  "k_u": 5,
+  "k_v": 5,
+  "active_clusters_u": 5,
+  "active_clusters_v": 5,
+  "max_cluster_share": 0.4226415094339623,
+  "metrics": {
+    "q_bip": 0.25032706326878273,
+    "intra_edge_ratio": 0.5104988421837592,
+    "conductance": 0.5680737619898629,
+    "topic_npmi": 0.21537768956985426,
+    "nmi": 0.3737926128185,
+    "ari": 0.43010467413139425,
+    "macro_f1": 0.4920052142334124
+  },
+  "sec_per_epoch": 0.012137081249966286,
+  "total_train_sec": 0.9709664999973029,
+  "peak_vram_mb": 32.416015625,
+  "device": "cuda",
+  "assignments_path": "experiments/outputs/deep_baselines/wisconsin/shgp_seed45_assignments.npz",
+  "config": {
+    "k": 5,
+    "k_pseudo_init": 16,
+    "lpa_init_mode": "leiden_collapse_guard",
+    "epochs": 80,
+    "warmup_epochs": 15,
+    "lr": 0.005,
+    "hidden_dim": 128,
+    "align_mode": "hungarian"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "method": "shgp",
+  "dataset": "webkb",
+  "seed": 42,
+  "k_u": 4,
+  "k_v": 4,
+  "active_clusters_u": 4,
+  "active_clusters_v": 4,
+  "max_cluster_share": 0.408,
+  "metrics": {
+    "q_bip": 0.1764470952376641,
+    "intra_edge_ratio": 0.4557019616077834,
+    "conductance": 0.6262731210321832,
+    "topic_npmi": 0.13982497904783847,
+    "nmi": 0.36762350316212256,
+    "ari": 0.38627808127238,
+    "macro_f1": 0.6035236657156796
+  },
+  "sec_per_epoch": 0.028510182500031078,
+  "total_train_sec": 2.2808146000024863,
+  "peak_vram_mb": 113.07373046875,
+  "device": "cuda",
+  "assignments_path": "experiments/outputs/deep_baselines/webkb/shgp_seed42_assignments.npz",
+  "config": {
+    "k": 4,
+    "k_pseudo_init": 6,
+    "lpa_init_mode": "leiden_collapse_guard",
+    "epochs": 80,
+    "warmup_epochs": 15,
+    "lr": 0.005,
+    "hidden_dim": 128,
+    "align_mode": "hungarian"
+  }
+}

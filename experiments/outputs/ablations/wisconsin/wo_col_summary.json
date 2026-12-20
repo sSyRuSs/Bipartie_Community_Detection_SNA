@@ -1,0 +1,47 @@
+{
+  "method": "wo_col",
+  "group": "ablations",
+  "dataset": "wisconsin",
+  "n_seeds": 5,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "metrics_mean": {
+    "q_bip": 0.2322515589337648,
+    "intra_edge_ratio": 0.5957062679069037,
+    "conductance": 0.4394791296232146,
+    "topic_npmi": 0.22043491635147067,
+    "nmi": 0.32636606922322275,
+    "ari": 0.3793552603028873,
+    "macro_f1": 0.3825085633611055
+  },
+  "metrics_std": {
+    "q_bip": 0.028251078411275037,
+    "intra_edge_ratio": 0.0488521520025339,
+    "conductance": 0.07251006158349077,
+    "topic_npmi": 0.020064048666669502,
+    "nmi": 0.13282244151368577,
+    "ari": 0.14882738856475075,
+    "macro_f1": 0.10458138010895021
+  },
+  "k_u_mean": 3.2,
+  "k_u_std": 0.8366600265340756,
+  "k_v_mean": 3.2,
+  "k_v_std": 0.8366600265340756,
+  "stability_ari": 0.48047889773041286,
+  "stability_nmi": 0.4137423193129071,
+  "stability_ari_v": 0.3527226390678642,
+  "stability_nmi_v": 0.3072171351926151,
+  "total_train_sec_mean": 2.5126476200006436,
+  "total_train_sec_std": 0.05161258743257366,
+  "sec_per_epoch_mean": 0.012563238100003218,
+  "sec_per_epoch_std": 0.00025806293716286856,
+  "peak_vram_mb_mean": 37.28564453125,
+  "peak_vram_mb_std": 0.0,
+  "peak_vram_mb_max": 37.28564453125,
+  "coherence_encoder": null
+}

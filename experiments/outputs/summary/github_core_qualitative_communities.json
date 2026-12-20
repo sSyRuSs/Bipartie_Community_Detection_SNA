@@ -1,0 +1,451 @@
+{
+  "dataset": "github_core",
+  "method": "attr_bimodgnn",
+  "seed": 42,
+  "communities": [
+    {
+      "community_id": 0,
+      "num_repos": 276,
+      "num_topics": 3505,
+      "top_topics": [
+        {
+          "topic": "translation",
+          "degree": 52
+        },
+        {
+          "topic": "demo",
+          "degree": 51
+        },
+        {
+          "topic": "information-retrieval",
+          "degree": 51
+        },
+        {
+          "topic": "unity",
+          "degree": 49
+        },
+        {
+          "topic": "raspberry-pi",
+          "degree": 49
+        },
+        {
+          "topic": "mlx",
+          "degree": 47
+        },
+        {
+          "topic": "gui",
+          "degree": 47
+        },
+        {
+          "topic": "youtube",
+          "degree": 47
+        },
+        {
+          "topic": "book",
+          "degree": 46
+        },
+        {
+          "topic": "mobile-app",
+          "degree": 46
+        }
+      ]
+    },
+    {
+      "community_id": 1,
+      "num_repos": 9,
+      "num_topics": 0,
+      "top_topics": []
+    },
+    {
+      "community_id": 2,
+      "num_repos": 107,
+      "num_topics": 180,
+      "top_topics": [
+        {
+          "topic": "3d-point-clouds",
+          "degree": 11
+        },
+        {
+          "topic": "contrastive-loss",
+          "degree": 11
+        },
+        {
+          "topic": "video-prediction",
+          "degree": 11
+        },
+        {
+          "topic": "structure-from-motion",
+          "degree": 11
+        },
+        {
+          "topic": "flutter-plugins",
+          "degree": 10
+        },
+        {
+          "topic": "monocular-depth-estimation",
+          "degree": 10
+        },
+        {
+          "topic": "flutter-ui-collection",
+          "degree": 10
+        },
+        {
+          "topic": "3d-convolutional-network",
+          "degree": 10
+        },
+        {
+          "topic": "optical-character-recognition",
+          "degree": 10
+        },
+        {
+          "topic": "video-segmentation",
+          "degree": 10
+        }
+      ]
+    },
+    {
+      "community_id": 3,
+      "num_repos": 9849,
+      "num_topics": 257,
+      "top_topics": [
+        {
+          "topic": "deep-learning",
+          "degree": 5894
+        },
+        {
+          "topic": "machine-learning",
+          "degree": 4451
+        },
+        {
+          "topic": "pytorch",
+          "degree": 2136
+        },
+        {
+          "topic": "computer-vision",
+          "degree": 1674
+        },
+        {
+          "topic": "artificial-intelligence",
+          "degree": 1485
+        },
+        {
+          "topic": "flutter",
+          "degree": 1304
+        },
+        {
+          "topic": "data-science",
+          "degree": 844
+        },
+        {
+          "topic": "natural-language-processing",
+          "degree": 797
+        },
+        {
+          "topic": "nlp",
+          "degree": 772
+        },
+        {
+          "topic": "tensorflow",
+          "degree": 765
+        }
+      ]
+    },
+    {
+      "community_id": 4,
+      "num_repos": 149,
+      "num_topics": 40,
+      "top_topics": [
+        {
+          "topic": "collaborative-filtering",
+          "degree": 29
+        },
+        {
+          "topic": "ncnn",
+          "degree": 28
+        },
+        {
+          "topic": "darknet",
+          "degree": 27
+        },
+        {
+          "topic": "yolov4",
+          "degree": 23
+        },
+        {
+          "topic": "reinforcement-learning-algorithms",
+          "degree": 22
+        },
+        {
+          "topic": "recognition",
+          "degree": 21
+        },
+        {
+          "topic": "bayesian-optimization",
+          "degree": 20
+        },
+        {
+          "topic": "flutter-example",
+          "degree": 19
+        },
+        {
+          "topic": "causality",
+          "degree": 19
+        },
+        {
+          "topic": "vision-and-language",
+          "degree": 18
+        }
+      ]
+    },
+    {
+      "community_id": 5,
+      "num_repos": 60,
+      "num_topics": 4,
+      "top_topics": [
+        {
+          "topic": "matplotlib",
+          "degree": 23
+        },
+        {
+          "topic": "landmark-detection",
+          "degree": 13
+        },
+        {
+          "topic": "pytorch-cnn",
+          "degree": 12
+        },
+        {
+          "topic": "image-fusion",
+          "degree": 9
+        }
+      ]
+    },
+    {
+      "community_id": 6,
+      "num_repos": 98,
+      "num_topics": 85,
+      "top_topics": [
+        {
+          "topic": "animation",
+          "degree": 90
+        },
+        {
+          "topic": "graph",
+          "degree": 83
+        },
+        {
+          "topic": "material-design",
+          "degree": 68
+        },
+        {
+          "topic": "r",
+          "degree": 68
+        },
+        {
+          "topic": "reasoning",
+          "degree": 68
+        },
+        {
+          "topic": "course",
+          "degree": 61
+        },
+        {
+          "topic": "simulation",
+          "degree": 58
+        },
+        {
+          "topic": "rl",
+          "degree": 52
+        },
+        {
+          "topic": "flask",
+          "degree": 46
+        },
+        {
+          "topic": "word2vec",
+          "degree": 44
+        }
+      ]
+    },
+    {
+      "community_id": 7,
+      "num_repos": 1062,
+      "num_topics": 434,
+      "top_topics": [
+        {
+          "topic": "llm",
+          "degree": 4036
+        },
+        {
+          "topic": "react",
+          "degree": 2152
+        },
+        {
+          "topic": "ai",
+          "degree": 2103
+        },
+        {
+          "topic": "kubernetes",
+          "degree": 1523
+        },
+        {
+          "topic": "vue",
+          "degree": 1107
+        },
+        {
+          "topic": "devops",
+          "degree": 862
+        },
+        {
+          "topic": "cybersecurity",
+          "degree": 850
+        },
+        {
+          "topic": "javascript",
+          "degree": 802
+        },
+        {
+          "topic": "typescript",
+          "degree": 786
+        },
+        {
+          "topic": "mcp",
+          "degree": 665
+        }
+      ]
+    },
+    {
+      "community_id": 8,
+      "num_repos": 61,
+      "num_topics": 0,
+      "top_topics": []
+    },
+    {
+      "community_id": 10,
+      "num_repos": 43,
+      "num_topics": 2,
+      "top_topics": [
+        {
+          "topic": "rlhf",
+          "degree": 40
+        },
+        {
+          "topic": "geospatial",
+          "degree": 35
+        }
+      ]
+    },
+    {
+      "community_id": 11,
+      "num_repos": 6,
+      "num_topics": 0,
+      "top_topics": []
+    },
+    {
+      "community_id": 12,
+      "num_repos": 211,
+      "num_topics": 54,
+      "top_topics": [
+        {
+          "topic": "lidar-point-cloud",
+          "degree": 11
+        },
+        {
+          "topic": "person-reidentification",
+          "degree": 9
+        },
+        {
+          "topic": "frame-interpolation",
+          "degree": 8
+        },
+        {
+          "topic": "differentiable-rendering",
+          "degree": 8
+        },
+        {
+          "topic": "scene-text-detection",
+          "degree": 8
+        },
+        {
+          "topic": "gaussian-mixture-models",
+          "degree": 8
+        },
+        {
+          "topic": "fire-detection",
+          "degree": 7
+        },
+        {
+          "topic": "3d-scene-understanding",
+          "degree": 7
+        },
+        {
+          "topic": "pretrained-weights",
+          "degree": 7
+        },
+        {
+          "topic": "scene-graph",
+          "degree": 7
+        }
+      ]
+    },
+    {
+      "community_id": 13,
+      "num_repos": 9516,
+      "num_topics": 0,
+      "top_topics": []
+    },
+    {
+      "community_id": 14,
+      "num_repos": 0,
+      "num_topics": 23,
+      "top_topics": [
+        {
+          "topic": "ml",
+          "degree": 210
+        },
+        {
+          "topic": "algorithms",
+          "degree": 70
+        },
+        {
+          "topic": "lora",
+          "degree": 68
+        },
+        {
+          "topic": "training",
+          "degree": 56
+        },
+        {
+          "topic": "text-generation",
+          "degree": 45
+        },
+        {
+          "topic": "cv",
+          "degree": 40
+        },
+        {
+          "topic": "xgboost",
+          "degree": 38
+        },
+        {
+          "topic": "package",
+          "degree": 36
+        },
+        {
+          "topic": "explainability",
+          "degree": 30
+        },
+        {
+          "topic": "mxnet",
+          "degree": 25
+        }
+      ]
+    },
+    {
+      "community_id": 15,
+      "num_repos": 108,
+      "num_topics": 0,
+      "top_topics": []
+    }
+  ]
+}

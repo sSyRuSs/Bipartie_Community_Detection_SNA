@@ -1,0 +1,37 @@
+{
+  "method": "proj_leiden",
+  "dataset": "imdb",
+  "seed": 44,
+  "k_u": 4,
+  "k_v": 4,
+  "active_clusters_u": 4,
+  "active_clusters_v": 4,
+  "max_cluster_share": 0.3727714748784441,
+  "metrics": {
+    "q_bip": 0.15679331744246433,
+    "intra_edge_ratio": 0.4099523715022822,
+    "conductance": 0.6242087908774827,
+    "topic_npmi": 0.12660371829213846,
+    "nmi": 0.15435574229720306,
+    "ari": 0.06411825439112544,
+    "macro_f1": 0.06150715587713932
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 0.40800899999976536,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/imdb/proj_leiden_seed44_assignments.npz",
+  "config": {
+    "projection_weighting": "cooccurrence",
+    "resolution": 1.0,
+    "k_requested": null,
+    "alignment_mode": "hungarian",
+    "raw_k_u": 4,
+    "raw_k_v": 4,
+    "non_empty_u": 4,
+    "non_empty_v": 4,
+    "cluster_entropy_u": 1.3406544922947643,
+    "cluster_entropy_v": 1.3523990111716087,
+    "coherence_encoder": null
+  }
+}

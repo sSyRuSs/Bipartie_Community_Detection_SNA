@@ -1,0 +1,37 @@
+{
+  "method": "proj_louvain",
+  "dataset": "webkb",
+  "seed": 42,
+  "k_u": 3,
+  "k_v": 3,
+  "active_clusters_u": 3,
+  "active_clusters_v": 3,
+  "max_cluster_share": 0.486544415336985,
+  "metrics": {
+    "q_bip": 0.18279364385301972,
+    "intra_edge_ratio": 0.5212930395879632,
+    "conductance": 0.4880234170614585,
+    "topic_npmi": 0.16199688132540782,
+    "nmi": 0.22382274557588513,
+    "ari": 0.22753197904072264,
+    "macro_f1": 0.46497868490051075
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 10.309214200000042,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/webkb/proj_louvain_seed42_assignments.npz",
+  "config": {
+    "projection_weighting": "cooccurrence",
+    "resolution": 1.0,
+    "k_requested": null,
+    "alignment_mode": "hungarian",
+    "raw_k_u": 3,
+    "raw_k_v": 3,
+    "non_empty_u": 3,
+    "non_empty_v": 3,
+    "cluster_entropy_u": 1.045000164857105,
+    "cluster_entropy_v": 1.0624026334822718,
+    "coherence_encoder": null
+  }
+}

@@ -1,0 +1,90 @@
+# === Python & Virtual Environments ===
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# === Testing, Linting & Type Caches ===
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# === Jupyter / Notebooks ===
+.ipynb_checkpoints/
+
+# === Secrets & Credentials ===
+.env
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+
+# === Large Tensor Caches, Models & Raw Databases ===
+data/cache/*.pt
+data/cache/*.pth
+data/cache/*.npz
+*.pt
+*.pth
+*.ckpt
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# === Archives & Compressed Bundles ===
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+*.xz
+
+# === Temporary Downloads, Office Locks & Logs ===
+*.crdownload
+*.part
+*.tmp
+*.bak
+*.log
+~$*
+
+# === Old Thesis Drafts (keep final DOCX, PDF, HUIT LaTeX & A0 Poster) ===
+/Tieu_luan_Attr_BiModGNN_HUIT_Overleaf.pdf
+paper/*.docx
+!paper/Tieu_luan_Attr_BiModGNN_HUIT_v7_final_NB1234_r3.docx
+paper/*.pdf
+!paper/Tieu_luan_Attr_BiModGNN_HUIT_v7_final_NB1234_r3.pdf
+paper/overleaf/
+paper/thesis_report.md
+
+# === LaTeX Build Artifacts ===
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+*.nav
+*.snm
+
+# === Local Tooling & IDE ===
+graphify-out/
+kaggle_showcase_work/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

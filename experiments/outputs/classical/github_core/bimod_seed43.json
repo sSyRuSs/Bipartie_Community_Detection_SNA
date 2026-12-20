@@ -1,0 +1,37 @@
+{
+  "method": "bimod",
+  "dataset": "github_core",
+  "seed": 43,
+  "k_u": 382,
+  "k_v": 382,
+  "active_clusters_u": 382,
+  "active_clusters_v": 382,
+  "max_cluster_share": 0.3299466481094874,
+  "metrics": {
+    "q_bip": 0.5506580885028161,
+    "intra_edge_ratio": 0.7274125963372353,
+    "conductance": 0.7003879227493995,
+    "semantic_coherence": 0.613711505798349,
+    "coh_u": 0.6431025476262271,
+    "coh_v": 0.5860133865603464,
+    "coh_uv": 0.5843204639704709,
+    "tfidf_coh_u": 0.026979208642781183,
+    "topic_npmi": 0.2289987346603197
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 2.6712376000000404,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/github_core/bimod_seed43_assignments.npz",
+  "config": {
+    "resolution": 1.0,
+    "k_requested": null,
+    "auto_k": 383,
+    "brim_polished": true,
+    "non_empty_u": 382,
+    "non_empty_v": 382,
+    "cluster_entropy_u": 2.448667650223594,
+    "cluster_entropy_v": 2.9031864529576157,
+    "coherence_encoder": "BAAI/bge-small-en-v1.5"
+  }
+}

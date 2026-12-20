@@ -1,0 +1,47 @@
+{
+  "method": "coin",
+  "group": "deep_baselines",
+  "dataset": "wisconsin",
+  "n_seeds": 5,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "metrics_mean": {
+    "q_bip": 0.023932633442715533,
+    "intra_edge_ratio": 0.6582518937163939,
+    "conductance": 0.8466085322412187,
+    "topic_npmi": 0.12525588320411044,
+    "nmi": 0.10073155879708692,
+    "ari": 0.11806963484802202,
+    "macro_f1": 0.22356664565355283
+  },
+  "metrics_std": {
+    "q_bip": 0.025590801739716125,
+    "intra_edge_ratio": 0.08806992686437903,
+    "conductance": 0.14565973915668218,
+    "topic_npmi": 0.0619145282279801,
+    "nmi": 0.00811744172192324,
+    "ari": 0.0368175891836865,
+    "macro_f1": 0.026272166075675056
+  },
+  "k_u_mean": 5.0,
+  "k_u_std": 0.0,
+  "k_v_mean": 5.0,
+  "k_v_std": 0.0,
+  "stability_ari": 0.36573325766254083,
+  "stability_nmi": 0.3878154628932601,
+  "stability_ari_v": 0.051414751596250675,
+  "stability_nmi_v": 0.0648501495102592,
+  "total_train_sec_mean": 1.5030964600002334,
+  "total_train_sec_std": 0.1613474419210994,
+  "sec_per_epoch_mean": 0.015030964600002333,
+  "sec_per_epoch_std": 0.0016134744192109942,
+  "peak_vram_mb_mean": 54.5087890625,
+  "peak_vram_mb_std": 0.0,
+  "peak_vram_mb_max": 54.5087890625,
+  "coherence_encoder": null
+}

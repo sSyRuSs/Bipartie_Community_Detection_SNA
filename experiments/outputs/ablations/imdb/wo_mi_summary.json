@@ -1,0 +1,47 @@
+{
+  "method": "wo_mi",
+  "group": "ablations",
+  "dataset": "imdb",
+  "n_seeds": 5,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "metrics_mean": {
+    "q_bip": 0.21398412978096112,
+    "intra_edge_ratio": 0.2933717007342727,
+    "conductance": 0.7733718462310072,
+    "topic_npmi": -0.04384366864632283,
+    "nmi": 0.22446740969869952,
+    "ari": 0.07643773386474102,
+    "macro_f1": 0.21095744772140196
+  },
+  "metrics_std": {
+    "q_bip": 0.035139500320353186,
+    "intra_edge_ratio": 0.026196693234895905,
+    "conductance": 0.05770951722847088,
+    "topic_npmi": 0.030730129669913998,
+    "nmi": 0.05384390361346506,
+    "ari": 0.029529939765481628,
+    "macro_f1": 0.04915399893788653
+  },
+  "k_u_mean": 15.8,
+  "k_u_std": 1.6431676725154982,
+  "k_v_mean": 16.6,
+  "k_v_std": 0.8944271909999159,
+  "stability_ari": 0.11404410151686754,
+  "stability_nmi": 0.2813695927474832,
+  "stability_ari_v": 0.08566444432862334,
+  "stability_nmi_v": 0.1789695511080804,
+  "total_train_sec_mean": 2.754150659999868,
+  "total_train_sec_std": 0.3037288564462866,
+  "sec_per_epoch_mean": 0.013770753299999342,
+  "sec_per_epoch_std": 0.001518644282231433,
+  "peak_vram_mb_mean": 40.12060546875,
+  "peak_vram_mb_std": 0.0,
+  "peak_vram_mb_max": 40.12060546875,
+  "coherence_encoder": null
+}

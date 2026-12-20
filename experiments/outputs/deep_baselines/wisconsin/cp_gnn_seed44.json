@@ -1,0 +1,34 @@
+{
+  "method": "cp_gnn",
+  "dataset": "wisconsin",
+  "seed": 44,
+  "k_u": 5,
+  "k_v": 5,
+  "active_clusters_u": 5,
+  "active_clusters_v": 5,
+  "max_cluster_share": 0.5707574867880212,
+  "metrics": {
+    "q_bip": 0.010409849069758198,
+    "intra_edge_ratio": 0.24078653008359827,
+    "conductance": 0.8775397532500865,
+    "topic_npmi": 0.20150064008002405,
+    "nmi": 0.01975926231511331,
+    "ari": -0.002655363358852853,
+    "macro_f1": 0.2134675203178554
+  },
+  "sec_per_epoch": 0.0192817662500147,
+  "total_train_sec": 1.5425413000011758,
+  "peak_vram_mb": 39.45703125,
+  "device": "cuda",
+  "assignments_path": "experiments/outputs/deep_baselines/wisconsin/cp_gnn_seed44_assignments.npz",
+  "config": {
+    "k": 5,
+    "epochs": 80,
+    "lr": 0.01,
+    "hidden_dim": 128,
+    "max_k_path": 2,
+    "batch_pairs": 530,
+    "neg_samples": 3,
+    "align_mode": "hungarian"
+  }
+}

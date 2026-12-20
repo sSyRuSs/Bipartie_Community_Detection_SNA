@@ -1,0 +1,116 @@
+{
+  "method": "wo_mi",
+  "dataset": "webkb",
+  "seed": 42,
+  "k_u": 4,
+  "k_v": 4,
+  "active_clusters_u": 4,
+  "active_clusters_v": 4,
+  "max_cluster_share": 0.27,
+  "metrics": {
+    "q_bip": 0.18407273882509495,
+    "intra_edge_ratio": 0.4282289534008784,
+    "conductance": 0.5724557745637561,
+    "topic_npmi": 0.14413468798099638,
+    "nmi": 0.41939967822114305,
+    "ari": 0.3919438932203706,
+    "macro_f1": 0.6522390727083761
+  },
+  "sec_per_epoch": 0.03140499150000323,
+  "total_train_sec": 6.280998300000647,
+  "peak_vram_mb": 119.3544921875,
+  "device": "cuda",
+  "assignments_path": "experiments/outputs/ablations/webkb/wo_mi_seed42_assignments.npz",
+  "config": {
+    "k": 4,
+    "epochs": 200,
+    "lr": 0.005,
+    "weight_decay": 0.0001,
+    "hidden_dim": 128,
+    "num_layers": 2,
+    "dropout": 0.3,
+    "tau": 1.0,
+    "alpha": 1.0,
+    "beta": 0.0,
+    "use_attr": true,
+    "loss_history": [
+      {
+        "loss_total": 0.013497307896614075,
+        "q_bip_soft": 1.1175870895385742e-06,
+        "loss_col": 0.013498425483703613,
+        "loss_mi": 0.0,
+        "epoch": 1.0
+      },
+      {
+        "loss_total": -0.04140770435333252,
+        "q_bip_soft": 0.046881139278411865,
+        "loss_col": 0.005473434925079346,
+        "loss_mi": 0.0,
+        "epoch": 20.0
+      },
+      {
+        "loss_total": -0.07464763522148132,
+        "q_bip_soft": 0.07972964644432068,
+        "loss_col": 0.0050820112228393555,
+        "loss_mi": 0.0,
+        "epoch": 40.0
+      },
+      {
+        "loss_total": -0.12630873918533325,
+        "q_bip_soft": 0.12761211395263672,
+        "loss_col": 0.0013033747673034668,
+        "loss_mi": 0.0,
+        "epoch": 60.0
+      },
+      {
+        "loss_total": -0.15663889050483704,
+        "q_bip_soft": 0.15801694989204407,
+        "loss_col": 0.0013780593872070312,
+        "loss_mi": 0.0,
+        "epoch": 80.0
+      },
+      {
+        "loss_total": -0.17606320977210999,
+        "q_bip_soft": 0.17805668711662292,
+        "loss_col": 0.0019934773445129395,
+        "loss_mi": 0.0,
+        "epoch": 100.0
+      },
+      {
+        "loss_total": -0.17995062470436096,
+        "q_bip_soft": 0.18175533413887024,
+        "loss_col": 0.0018047094345092773,
+        "loss_mi": 0.0,
+        "epoch": 120.0
+      },
+      {
+        "loss_total": -0.18063941597938538,
+        "q_bip_soft": 0.18243172764778137,
+        "loss_col": 0.001792311668395996,
+        "loss_mi": 0.0,
+        "epoch": 140.0
+      },
+      {
+        "loss_total": -0.18108540773391724,
+        "q_bip_soft": 0.18292999267578125,
+        "loss_col": 0.0018445849418640137,
+        "loss_mi": 0.0,
+        "epoch": 160.0
+      },
+      {
+        "loss_total": -0.18149442970752716,
+        "q_bip_soft": 0.1832820326089859,
+        "loss_col": 0.0017876029014587402,
+        "loss_mi": 0.0,
+        "epoch": 180.0
+      },
+      {
+        "loss_total": -0.18169574439525604,
+        "q_bip_soft": 0.18362413346767426,
+        "loss_col": 0.0019283890724182129,
+        "loss_mi": 0.0,
+        "epoch": 200.0
+      }
+    ]
+  }
+}

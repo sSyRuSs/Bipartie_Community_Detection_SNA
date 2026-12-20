@@ -1,0 +1,37 @@
+{
+  "method": "spectral_coclus",
+  "dataset": "github_core",
+  "seed": 45,
+  "k_u": 16,
+  "k_v": 16,
+  "active_clusters_u": 16,
+  "active_clusters_v": 16,
+  "max_cluster_share": 0.19062862444908374,
+  "metrics": {
+    "q_bip": 0.43775221744381254,
+    "intra_edge_ratio": 0.5615388433150644,
+    "conductance": 0.5124938432090058,
+    "semantic_coherence": 0.6084340508875632,
+    "coh_u": 0.6400160958557665,
+    "coh_v": 0.5750484864000981,
+    "coh_uv": 0.57685200591936,
+    "tfidf_coh_u": 0.01944260578497102,
+    "topic_npmi": 0.07891916815107174
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 0.28244549999999435,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/github_core/spectral_coclus_seed45_assignments.npz",
+  "config": {
+    "k_requested": 16,
+    "k_effective": 16,
+    "zero_degree_u": 0,
+    "zero_degree_v": 0,
+    "non_empty_u": 16,
+    "non_empty_v": 16,
+    "cluster_entropy_u": 2.301127450497755,
+    "cluster_entropy_v": 2.334856570550821,
+    "coherence_encoder": "BAAI/bge-small-en-v1.5"
+  }
+}

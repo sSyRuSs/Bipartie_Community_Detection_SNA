@@ -1,0 +1,49 @@
+{
+  "method": "bimod",
+  "dataset": "imdb",
+  "seed": 42,
+  "k_u": 87,
+  "k_v": 87,
+  "active_clusters_u": 87,
+  "active_clusters_v": 87,
+  "max_cluster_share": 0.21555915721231766,
+  "metrics": {
+    "q_bip": 0.2888343514356623,
+    "intra_edge_ratio": 0.438678309188331,
+    "conductance": 0.7921169031475932,
+    "topic_npmi": 0.21236362911614703,
+    "nmi": 0.34855422376827955,
+    "ari": 0.11230542974189864,
+    "macro_f1": 0.17035392680794495
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 0.2678980999999112,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/imdb/bimod_seed42_assignments.npz",
+  "config": {
+    "resolution": 1.0,
+    "k_requested": null,
+    "auto_k": 87,
+    "brim_polished": true,
+    "non_empty_u": 87,
+    "non_empty_v": 87,
+    "cluster_entropy_u": 2.6908157707370775,
+    "cluster_entropy_v": 2.683157189954943,
+    "coherence_encoder": null,
+    "fixed_k_comparison": {
+      "k_target": 17,
+      "k_u": 14,
+      "k_v": 14,
+      "metrics": {
+        "q_bip": 0.3113392434230309,
+        "intra_edge_ratio": 0.486108354832308,
+        "conductance": 0.6753201998593754,
+        "topic_npmi": 0.1526040655818356,
+        "nmi": 0.241914595140309,
+        "ari": 0.1111898530138743,
+        "macro_f1": 0.11995600883520134
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "method": "bimod",
+  "dataset": "wisconsin",
+  "seed": 43,
+  "k_u": 29,
+  "k_v": 29,
+  "active_clusters_u": 29,
+  "active_clusters_v": 29,
+  "max_cluster_share": 0.4226415094339623,
+  "metrics": {
+    "q_bip": 0.2467169258368428,
+    "intra_edge_ratio": 0.46618784096707094,
+    "conductance": 0.813107317737289,
+    "topic_npmi": 0.28497803051373566,
+    "nmi": 0.45437891130074726,
+    "ari": 0.4458807410359371,
+    "macro_f1": 0.5471621739113999
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 0.2626116000001275,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/wisconsin/bimod_seed43_assignments.npz",
+  "config": {
+    "resolution": 1.0,
+    "k_requested": null,
+    "auto_k": 106,
+    "brim_polished": true,
+    "non_empty_u": 29,
+    "non_empty_v": 29,
+    "cluster_entropy_u": 1.8028574291414265,
+    "cluster_entropy_v": 2.1328463162811486,
+    "coherence_encoder": null
+  }
+}

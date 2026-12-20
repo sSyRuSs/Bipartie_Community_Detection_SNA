@@ -1,0 +1,51 @@
+{
+  "method": "spectral_coclus",
+  "group": "classical",
+  "dataset": "github_full",
+  "n_seeds": 5,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "metrics_mean": {
+    "q_bip": 0.4350728705837019,
+    "intra_edge_ratio": 0.8844468313641245,
+    "conductance": 0.17382999084499356,
+    "semantic_coherence": 0.5875100844889385,
+    "coh_u": 0.6194498336460351,
+    "coh_v": 0.5485188820763228,
+    "coh_uv": 0.5555703353318417,
+    "tfidf_coh_u": 0.010264967807989158,
+    "topic_npmi": 0.020859646627104857
+  },
+  "metrics_std": {
+    "q_bip": 0.03871655068555052,
+    "intra_edge_ratio": 0.023324007690643134,
+    "conductance": 0.011252134240656434,
+    "semantic_coherence": 0.0023245875745401077,
+    "coh_u": 0.003339074343882069,
+    "coh_v": 0.0005970647135326866,
+    "coh_uv": 0.001316907578036464,
+    "tfidf_coh_u": 0.0012503727655897964,
+    "topic_npmi": 0.021600202807929653
+  },
+  "k_u_mean": 16.0,
+  "k_u_std": 0.0,
+  "k_v_mean": 16.0,
+  "k_v_std": 0.0,
+  "stability_ari": 0.5487616382015366,
+  "stability_nmi": 0.5164206924910946,
+  "stability_ari_v": 0.4126622044790443,
+  "stability_nmi_v": 0.3677172620111883,
+  "total_train_sec_mean": 0.6995389600000635,
+  "total_train_sec_std": 0.05679382448639018,
+  "sec_per_epoch_mean": null,
+  "sec_per_epoch_std": null,
+  "peak_vram_mb_mean": 0.0,
+  "peak_vram_mb_std": 0.0,
+  "peak_vram_mb_max": 0.0,
+  "coherence_encoder": "BAAI/bge-small-en-v1.5"
+}

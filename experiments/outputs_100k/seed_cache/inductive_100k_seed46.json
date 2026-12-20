@@ -1,0 +1,22 @@
+{
+  "seed": 46,
+  "n_test_repos": 15004,
+  "n_test_edges": 101770,
+  "cold_start": {
+    "latency_ms": 3.721800001585507,
+    "q_bip": 0.21429395890053704,
+    "intra_edge_ratio": 0.3442664832465363,
+    "semantic_coherence": 0.5937875658042003,
+    "coherence_lift": 0.01876836489692113,
+    "nmi_vs_full": 0.2652936856807915
+  },
+  "inductive_few_edge": {
+    "latency_ms": 11.941499999011285,
+    "q_bip": 0.4566474481562364,
+    "intra_edge_ratio": 0.5791195833742754,
+    "semantic_coherence": 0.6001501407839143,
+    "coherence_lift": 0.02513093987663506,
+    "nmi_vs_full": 0.5186087138517222
+  },
+  "bimod_full_rerun_ms": 26097.188699999606
+}

@@ -1,0 +1,37 @@
+{
+  "method": "proj_leiden",
+  "dataset": "webkb",
+  "seed": 42,
+  "k_u": 3,
+  "k_v": 3,
+  "active_clusters_u": 3,
+  "active_clusters_v": 3,
+  "max_cluster_share": 0.486544415336985,
+  "metrics": {
+    "q_bip": 0.18270256251289696,
+    "intra_edge_ratio": 0.5210422244387282,
+    "conductance": 0.48830041464837737,
+    "topic_npmi": 0.16202385285056256,
+    "nmi": 0.22382274557588508,
+    "ari": 0.22753197904072264,
+    "macro_f1": 0.46497868490051075
+  },
+  "sec_per_epoch": null,
+  "total_train_sec": 13.79679299999998,
+  "peak_vram_mb": 0.0,
+  "device": "cpu",
+  "assignments_path": "experiments/outputs/classical/webkb/proj_leiden_seed42_assignments.npz",
+  "config": {
+    "projection_weighting": "cooccurrence",
+    "resolution": 1.0,
+    "k_requested": null,
+    "alignment_mode": "hungarian",
+    "raw_k_u": 3,
+    "raw_k_v": 3,
+    "non_empty_u": 3,
+    "non_empty_v": 3,
+    "cluster_entropy_u": 1.045000164857105,
+    "cluster_entropy_v": 1.066391525567067,
+    "coherence_encoder": null
+  }
+}

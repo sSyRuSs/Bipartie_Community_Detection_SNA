@@ -1,0 +1,51 @@
+{
+  "method": "cp_gnn",
+  "group": "deep_baselines",
+  "dataset": "github_core",
+  "n_seeds": 5,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "metrics_mean": {
+    "q_bip": 0.0038854440101063203,
+    "intra_edge_ratio": 0.06842832935103978,
+    "conductance": 0.961303393243235,
+    "semantic_coherence": 0.5756205120878477,
+    "coh_u": 0.5999982523574883,
+    "coh_v": 0.5565321194477686,
+    "coh_uv": 0.5512427718182071,
+    "tfidf_coh_u": 0.006482471553395444,
+    "topic_npmi": -0.4065158980945253
+  },
+  "metrics_std": {
+    "q_bip": 0.0009457706546474805,
+    "intra_edge_ratio": 0.0006109336923584408,
+    "conductance": 0.0006565362095780709,
+    "semantic_coherence": 3.7969634464195085e-05,
+    "coh_u": 1.2001924566838275e-05,
+    "coh_v": 1.4322139954323922e-05,
+    "coh_uv": 7.682729884222133e-05,
+    "tfidf_coh_u": 5.641686796750988e-06,
+    "topic_npmi": 0.002023047989105733
+  },
+  "k_u_mean": 16.0,
+  "k_u_std": 0.0,
+  "k_v_mean": 16.0,
+  "k_v_std": 0.0,
+  "stability_ari": -4.142243035067698e-05,
+  "stability_nmi": 0.0017789007815241468,
+  "stability_ari_v": 0.20410611770275736,
+  "stability_nmi_v": 0.06297125027291255,
+  "total_train_sec_mean": 3.749080900000263,
+  "total_train_sec_std": 0.03398977216627476,
+  "sec_per_epoch_mean": 0.046863511250003285,
+  "sec_per_epoch_std": 0.0004248721520784342,
+  "peak_vram_mb_mean": 540.106640625,
+  "peak_vram_mb_std": 0.16661326824534564,
+  "peak_vram_mb_max": 540.18115234375,
+  "coherence_encoder": "BAAI/bge-small-en-v1.5"
+}
